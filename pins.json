@@ -1,0 +1,38 @@
+[
+ {
+  "url": "https://huggingface.co/datasets/SharpMeow/pherc0332-afv-fibers/resolve/cf3280f2e79acc2ccfe31796f9d335d0c6ba4a99/tiles/z01024_y01024_x00000.afv",
+  "sha256": "f59db2d02fb574caf93eb97c66c7624e5ce06c1f4c9c77fc1456fa9283cd86b7",
+  "frame": "PHerc0332/20251211183505",
+  "size": 20963328
+ },
+ {
+  "url": "https://huggingface.co/datasets/SharpMeow/pherc0332-afv-fibers/resolve/cf3280f2e79acc2ccfe31796f9d335d0c6ba4a99/tiles/z01024_y01024_x01024.afv",
+  "sha256": "67ff1afedb8f53fdf84248aff41b46ad406fa2abcf8a9923cdbc333b593b9cd9",
+  "frame": "PHerc0332/20251211183505",
+  "size": 104583168
+ },
+ {
+  "url": "https://huggingface.co/datasets/SharpMeow/pherc0332-afv-fibers/resolve/cf3280f2e79acc2ccfe31796f9d335d0c6ba4a99/tiles/z01024_y01024_x02048.afv",
+  "sha256": "4fae2d1b136b7f57c8e95dfda077f93d9f1cc8b838f9eca4c0ec8ba87e44ff7e",
+  "frame": "PHerc0332/20251211183505",
+  "size": 107352064
+ },
+ {
+  "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z01024_y02048_x01024.afv",
+  "sha256": "558571ad7dd67732687eccc3dda8fdaaccce078cd20a68bf85e1b90d42355765",
+  "frame": "PHerc1667/20251217075048",
+  "size": 50286592
+ },
+ {
+  "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z01024_y02048_x02048.afv",
+  "sha256": "155b5114ddf641a5db178b710a32b62fc89be27b499c5a9cce95e3b2ce3ad58f",
+  "frame": "PHerc1667/20251217075048",
+  "size": 42254336
+ },
+ {
+  "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z04096_y01024_x02048.afv",
+  "sha256": "e8ec3090a780a7df3d4b2e689d19bf429fe3d272510ac2b7b6b7da5f745e3ef1",
+  "frame": "PHerc1667/20251217075048",
+  "size": 43638784
+ }
+]

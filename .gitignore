@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+*.afv
+*.part
+*.zarr/
+raw/
+demo/
+evidence/human/replay.json
+evidence/
+assets/

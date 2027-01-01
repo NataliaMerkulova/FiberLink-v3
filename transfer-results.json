@@ -1,0 +1,30 @@
+{
+  "PHerc1667": {
+    "apertures": 2304,
+    "empty_side": 2146,
+    "eligible": 152,
+    "unscored_same_id_pairs": 0,
+    "gains": 13,
+    "losses": 0,
+    "combined": {
+      "full": 117,
+      "held": 35,
+      "position_miss": 0,
+      "different_id": 1
+    },
+    "two_way": {
+      "full": 130,
+      "held": 22,
+      "position_miss": 0,
+      "different_id": 2
+    },
+    "shortlist": {
+      "full": 121,
+      "held": 31,
+      "position_miss": 0,
+      "different_id": 2,
+      "gains": 4,
+      "losses": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "apertures": 2304,
+  "empty_side": 2060,
+  "eligible": 249,
+  "unscored_same_id_pairs": 0,
+  "gains": 21,
+  "losses": 0,
+  "combined": {
+    "full": 215,
+    "held": 34,
+    "position_miss": 0,
+    "different_id": 0
+  },
+  "two_way": {
+    "full": 236,
+    "held": 13,
+    "position_miss": 0,
+    "different_id": 2
+  },
+  "shortlist": {
+    "full": 222,
+    "held": 27,
+    "position_miss": 0,
+    "different_id": 0,
+    "gains": 7,
+    "losses": 0
+  }
+}

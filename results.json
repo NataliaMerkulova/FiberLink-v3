@@ -1,0 +1,58 @@
+{
+  "PHerc0332": {
+    "apertures": 2304,
+    "empty_side": 1514,
+    "eligible": 1030,
+    "unscored_same_id_pairs": 0,
+    "gains": 61,
+    "losses": 0,
+    "combined": {
+      "full": 915,
+      "held": 115,
+      "position_miss": 0,
+      "different_id": 5
+    },
+    "two_way": {
+      "full": 976,
+      "held": 54,
+      "position_miss": 0,
+      "different_id": 6
+    },
+    "shortlist": {
+      "full": 940,
+      "held": 90,
+      "position_miss": 0,
+      "different_id": 5,
+      "gains": 25,
+      "losses": 0
+    }
+  },
+  "PHerc1667": {
+    "apertures": 2304,
+    "empty_side": 1896,
+    "eligible": 345,
+    "unscored_same_id_pairs": 0,
+    "gains": 51,
+    "losses": 0,
+    "combined": {
+      "full": 237,
+      "held": 108,
+      "position_miss": 0,
+      "different_id": 5
+    },
+    "two_way": {
+      "full": 288,
+      "held": 57,
+      "position_miss": 0,
+      "different_id": 17
+    },
+    "shortlist": {
+      "full": 258,
+      "held": 87,
+      "position_miss": 0,
+      "different_id": 7,
+      "gains": 21,
+      "losses": 0
+    }
+  }
+}

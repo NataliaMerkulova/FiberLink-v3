@@ -1,0 +1,29 @@
+scroll_id,volume_id,grand_prize_2027,evidence,eligible_intervals,source,results_file
+PHerc0125,20250821151825,yes,partial data,335,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0125.json
+PHerc0191,20250821151635,yes,partial data,339,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0191.json
+PHerc0211,20250821151803,yes,partial data,309,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0211.json
+PHerc0257,20250821151750,yes,partial data,298,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0257.json
+PHerc0268,20251110183117,yes,partial data,92,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0268.json
+PHerc0358,20250821151737,yes,partial data,236,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0358.json
+PHerc0800,20250521135224,yes,partial data,127,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0800.json
+PHerc0813,20250821151723,yes,partial data,240,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0813.json
+PHerc0826,20250821151701,yes,band midpoint,1705,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,bands/PHerc0826.json
+PHerc1203,20250820131727,yes,partial data,70,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc1203.json
+PHerc1218,20250521120456,yes,partial data,167,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc1218.json
+PHerc1447,20250521151220,yes,partial data,93,https://dl.ash2txt.org/community-uploads/qual/AutomatedFiberVolumes/,results/extra-PHerc1447.json
+PHerc1545,20250821151648,yes,band midpoint,107,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,bands/PHerc1545.json
+PHerc0139,20250728140407,no,tiles,61,https://huggingface.co/datasets/SharpMeow/pherc0139-afv-fibers/resolve/3c6fd38e79007a9662e7990c15a89540db8d3578/tiles/index.json,results/summary.json
+PHerc0175A,20250521115057,no,partial data,32,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0175A.json
+PHerc0175B,20250521125822,no,partial data,38,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0175B.json
+PHerc0332,20251211183505,no,tiles,246,https://huggingface.co/datasets/SharpMeow/pherc0332-afv-fibers/resolve/cf3280f2e79acc2ccfe31796f9d335d0c6ba4a99/tiles/index.json,results/summary.json
+PHerc0483A,20250521140913,no,partial data,9,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0483A.json
+PHerc0483B,20251124083638,no,partial data,161,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0483B.json
+PHerc0490A,20250521151210,no,partial data,101,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0490A.json
+PHerc0490B,20250521151215,no,partial data,195,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0490B.json
+PHerc0814,20250804134230,no,tiles,254,https://huggingface.co/datasets/SharpMeow/pherc0814-afv-fibers/resolve/aead6af431cbaadfccf08822baf649b1131fb549/tiles/index.json,results/summary.json
+PHerc0841,20250821151531,no,tiles,180,https://huggingface.co/datasets/SharpMeow/pherc0841-afv-fibers/resolve/f3deaf98dda37cbee58adc58f93592c15217130a/tiles/index.json,results/summary.json
+PHerc0846A,20250728152254,no,partial data,65,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0846A.json
+PHerc0846B,20250804142305,no,partial data,363,https://huggingface.co/datasets/praveenperera/afv-v2-fibers/resolve/c72baafa9551caab4beaf5eeb79be0ea40d3f3e9/index.json,results/prefix/PHerc0846B.json
+PHerc1451,20260319101107,no,guided,280,https://dl.ash2txt.org/other/annotators/1451_fibers/,human/human-results.json
+PHerc1667,20251217075048,no,tiles,345,https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/index.json,results/summary.json
+PHercParis4,20230205180739,no,partial data,38,https://dl.ash2txt.org/community-uploads/qual/AutomatedFiberVolumes/,results/prefix/PHercParis4.json

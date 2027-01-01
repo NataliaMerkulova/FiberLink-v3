@@ -1,0 +1,20 @@
+[
+  {
+    "frame": "PHerc1667/20251217075048",
+    "size": 15273984,
+    "sha256": "8aabe9d3a1ca969b67a357ebf9c5d16ca0344b48d793e22f4e9a9bdf77809ead",
+    "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z00000_y02048_x02048.afv"
+  },
+  {
+    "frame": "PHerc1667/20251217075048",
+    "size": 23953408,
+    "sha256": "c628a4beb8cd4d966cefc35cc9952536156ecf7d7159f97c13baea2b06cc718a",
+    "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z06144_y00000_x02048.afv"
+  },
+  {
+    "frame": "PHerc1667/20251217075048",
+    "size": 27443200,
+    "sha256": "6a5e43d1e8e6b268d9da1dc274d5602cc1de6c7cd385e32df8eefa31b3e70a8a",
+    "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z05120_y01024_x00000.afv"
+  }
+]

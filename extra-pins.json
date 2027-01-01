@@ -1,0 +1,47 @@
+[
+  {
+    "tile": "z04096_y02048_x02048.afv",
+    "frame": "PHerc1667/20251217075048",
+    "sha256": "2934ca6bd8d3c3a4ac7125c6b131b05df97f78c134621b839da79fa94e6ea680",
+    "size": 30797824,
+    "box": [
+      16384,
+      20480,
+      8192,
+      12288,
+      8192,
+      12288
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z04096_y02048_x02048.afv"
+  },
+  {
+    "tile": "z04096_y01024_x00000.afv",
+    "frame": "PHerc1667/20251217075048",
+    "sha256": "bf2273947607a63892a76859494d70b12217e0f841f3f4d825d1caa50b476dd9",
+    "size": 36610048,
+    "box": [
+      16384,
+      20480,
+      4096,
+      8192,
+      0,
+      4096
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z04096_y01024_x00000.afv"
+  },
+  {
+    "tile": "z01024_y00000_x01024.afv",
+    "frame": "PHerc1667/20251217075048",
+    "sha256": "f64194bd43a86879e05e0eabffd708f99dd8a66418235fe084ae3036c90ba3eb",
+    "size": 20791296,
+    "box": [
+      4096,
+      8192,
+      0,
+      4096,
+      4096,
+      8192
+    ],
+    "url": "https://huggingface.co/datasets/SharpMeow/pherc1667-afv-fibers/resolve/72f4a031d032cadb2f5b11c91024325c2383ad51/tiles/z01024_y00000_x01024.afv"
+  }
+]

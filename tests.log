@@ -1,0 +1,25 @@
+test_different_sources_are_separate (test_benchmark.ExteriorBenchmark.test_different_sources_are_separate) ... ok
+test_fractional_vertex (test_benchmark.ExteriorBenchmark.test_fractional_vertex) ... ok
+test_mask_independence (test_benchmark.ExteriorBenchmark.test_mask_independence) ... ok
+test_no_mate (test_benchmark.ExteriorBenchmark.test_no_mate) ... ok
+test_hidden_xy_invariance (test_review.Review.test_hidden_xy_invariance) ... ok
+test_no_match (test_review.Review.test_no_match) ... ok
+test_order (test_review.Review.test_order) ... ok
+test_refuse_accepted (test_review.Review.test_refuse_accepted) ... ok
+test_subset (test_review.Review.test_subset) ... ok
+test_ambiguous (test_strict.Strict.test_ambiguous) ... ok
+test_export (test_strict.Strict.test_export) ... ok
+test_flip (test_strict.Strict.test_flip) ... ok
+test_invalid_pin (test_strict.Strict.test_invalid_pin) ... ok
+test_missing (test_strict.Strict.test_missing) ... ok
+test_nan (test_strict.Strict.test_nan) ... ok
+test_plateau (test_strict.Strict.test_plateau) ... ok
+test_shifted (test_strict.Strict.test_shifted) ... ok
+test_synthetic (test_strict.Strict.test_synthetic) ... ok
+test_translation (test_strict.Strict.test_translation) ... ok
+test_unobserved (test_strict.Strict.test_unobserved) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.121s
+
+OK
